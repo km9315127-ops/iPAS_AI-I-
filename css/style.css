@@ -1,0 +1,33 @@
+
+:root{--bg:#f5f7fb;--card:#fff;--primary:#1f4e79;--muted:#6b7280;--ok:#0f766e;--warn:#b45309;--danger:#b91c1c;}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans TC",Arial,sans-serif;background:var(--bg);color:#111827}
+header{background:linear-gradient(135deg,#1f4e79,#2b6cb0);color:#fff;padding:24px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:32px}
+header p{margin:0;opacity:.92}
+main{max-width:1100px;margin:24px auto;padding:0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(17,24,39,.08)}
+.btn,.nav-btn{display:inline-block;border:none;border-radius:12px;padding:11px 18px;background:var(--primary);color:#fff;text-decoration:none;cursor:pointer;font-size:15px}
+.btn.secondary,.nav-btn.secondary{background:#475569}.btn.light,.nav-btn.light{background:#e5eef8;color:#123}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.small{color:var(--muted);font-size:14px}
+.exam-layout{display:grid;grid-template-columns:1fr 300px;gap:20px}
+@media (max-width:900px){.exam-layout{grid-template-columns:1fr}}
+.statusbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.badge{background:#eef2ff;color:#3730a3;padding:8px 12px;border-radius:999px;font-size:14px}
+.question-title{font-size:22px;margin:0 0 16px}
+.options{display:grid;gap:12px}
+.option{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:1px solid #dbe3ef;border-radius:12px;background:#fff;cursor:pointer}
+.option input{margin-top:3px}
+.option.selected{border-color:#2563eb;background:#eff6ff}
+.sidebar h3{margin-top:0}
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.palette button{border:1px solid #cbd5e1;background:#fff;border-radius:10px;padding:10px 0;cursor:pointer}
+.palette button.answered{background:#dcfce7;border-color:#16a34a}
+.palette button.marked{background:#fef3c7;border-color:#d97706}
+.palette button.current{outline:3px solid #93c5fd}
+.result-item{padding:12px 0;border-top:1px solid #e5e7eb}
+.hidden{display:none}
+.note{padding:12px;background:#f8fafc;border-left:4px solid #93c5fd;border-radius:8px}
+footer{padding:24px 16px;text-align:center;color:var(--muted)}

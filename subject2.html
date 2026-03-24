@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>科目二：生成式 AI 應用與規劃</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1 id="pageTitle">科目二：生成式 AI 應用與規劃</h1>
+  <p>製作人：屏科大 / 楊忠原</p>
+</header>
+<main>
+  <div class="exam-layout" id="examPanel">
+    <section class="card">
+      <div class="statusbar">
+        <span class="badge" id="questionCounter"></span>
+        <span class="badge">已作答：<span id="answeredCount">0</span></span>
+        <span class="badge">已註記：<span id="markedCount">0</span></span>
+      </div>
+      <h2 id="examTitle">科目二：生成式 AI 應用與規劃</h2>
+      <p class="small" id="markState"></p>
+      <h3 class="question-title" id="questionText"></h3>
+      <div class="options" id="options"></div>
+      <p class="note" id="pageRef"></p>
+      <div class="actions">
+        <button class="nav-btn secondary" onclick="prevQuestion()">上一題</button>
+        <button class="nav-btn secondary" onclick="nextQuestion()">下一題</button>
+        <button class="nav-btn light" onclick="toggleMark()">註記 / 取消註記</button>
+        <button class="nav-btn" onclick="submitExam()">交卷評分</button>
+      </div>
+    </section>
+    <aside class="card sidebar">
+      <h3>操作功能</h3>
+      <div class="actions">
+        <button class="nav-btn" onclick="startFullExam()">完整 150 題</button>
+        <button class="nav-btn secondary" onclick="startMockExam()">隨機 25 題模擬考</button>
+        <a class="nav-btn light" href="index.html">回首頁</a>
+      </div>
+      <p class="small">可直接點題號跳題。</p>
+      <div class="palette" id="palette"></div>
+    </aside>
+  </div>
+  <section class="card hidden" id="resultPanel">
+    <h2 id="scoreText"></h2>
+    <div class="actions"><button class="nav-btn" onclick="startFullExam()">重新作答完整 150 題</button><button class="nav-btn secondary" onclick="startMockExam()">重新抽 25 題</button><a class="nav-btn light" href="index.html">回首頁</a></div>
+    <div id="resultBody"></div>
+  </section>
+</main>
+<footer>GitHub 簡化穩定版</footer>
+<script src="js/subject2_bank.js"></script>
+<script src="js/exam.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){ initExam('科目二：生成式 AI 應用與規劃', QUESTION_BANK); });
+</script>
+</body></html>
